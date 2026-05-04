@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "LdiLibro brand tokens — fonte di verità per valori esatti. Leggere in abbinamento a 2026-04-24-brand-style-guide-design.md per le regole d'uso.",
+  "color": {
+    "brand": {
+      "purple":           { "value": "#b2529e", "usage": "Accent principale, CTA, cookie button" },
+      "purple-dark":      { "value": "#974686", "usage": "Hover, badge genere libro, CTA secondari" },
+      "purple-deep":      { "value": "#aa4282", "usage": "Lettere accent nel logo wordmark" },
+      "gradient-start":   { "value": "#9b4b89", "usage": "Logo mark — inizio gradiente" },
+      "gradient-end":     { "value": "#792765", "usage": "Logo mark — fine gradiente" },
+      "aquamarine":       { "value": "#a1e2e2", "usage": "Secondo colore brand, gradiente top banner" }
+    },
+    "base": {
+      "black":            { "value": "#000000", "usage": "Primary, dark, body text, bottone default" },
+      "near-black":       { "value": "#191616", "usage": "Testo wordmark logo" },
+      "white":            { "value": "#ffffff", "usage": "Background principale" },
+      "gray-100":         { "value": "#f7f7f7", "usage": "Background light" },
+      "gray-150":         { "value": "#f0e9e9", "usage": "Background warm light" },
+      "gray-200":         { "value": "#eeeeee", "usage": "Divisori leggeri" },
+      "gray-300":         { "value": "#dee2e6", "usage": "Bordi Bootstrap default" },
+      "gray-400":         { "value": "#cfcfcf", "usage": "Bordi input, separatori" },
+      "gray-500":         { "value": "#adb5bd", "usage": "Disabilitato" },
+      "gray-600":         { "value": "#6c757d", "usage": "Testo secondario, placeholder" },
+      "gray-700":         { "value": "#495057", "usage": "Testo muted importante" },
+      "gray-800":         { "value": "#383838", "usage": "Testo scuro alternativo" },
+      "gray-900":         { "value": "#212529", "usage": "Quasi nero Bootstrap" }
+    },
+    "semantic": {
+      "body-text":        { "value": "#000000", "ref": "color.base.black" },
+      "link":             { "value": "#000000", "ref": "color.base.black" },
+      "border-default":   { "value": "#cfcfcf", "ref": "color.base.gray-400" },
+      "input-placeholder":{ "value": "#6c757d", "ref": "color.base.gray-600" },
+      "text-muted":       { "value": "#6c757d", "ref": "color.base.gray-600" },
+      "badge-genre":      { "value": "#974686", "ref": "color.brand.purple-dark" }
+    }
+  },
+  "gradient": {
+    "brand-primary": {
+      "value": "linear-gradient(135deg, #974686, #a1e2e2)",
+      "usage": "Elementi promozionali, bookroom cards, CTA hero"
+    },
+    "brand-banner": {
+      "value": "linear-gradient(to right, #a1e2e2, #b2529e)",
+      "usage": "Top banner homepage"
+    },
+    "logo-mark": {
+      "value": "linear-gradient SVG: gradientTransform matrix(6.92,31.46,-31.46,6.92,...) da #9b4b89 a #792765",
+      "usage": "Solo mark SVG logo — non riprodurre altrove. Usare direttamente il file SVG."
+    }
+  },
+  "typography": {
+    "font-family": {
+      "base":       { "value": "Roboto, sans-serif", "weights": [400, 500, 700], "usage": "Body, UI, label, form" },
+      "condensed":  { "value": "'Roboto Condensed', sans-serif", "weights": [700], "usage": "Titoli featured, card hero" },
+      "display":    { "value": "Eater, cursive", "weights": [400], "usage": "Solo decorativo/stagionale" }
+    },
+    "font-size": {
+      "xs":    { "value": "0.75rem",  "px": 12,  "usage": "Form label, tag" },
+      "sm":    { "value": "0.875rem", "px": 14,  "usage": "Caption, note, small" },
+      "base":  { "value": "1rem",     "px": 16,  "usage": "Body, paragrafi" },
+      "lead":  { "value": "1.25rem",  "px": 20,  "usage": "Intro, sottotitoli" },
+      "btn":   { "value": "1.125rem", "px": 18,  "usage": "Bottoni" },
+      "h6":    { "value": "1rem",     "px": 16 },
+      "h5":    { "value": "1.25rem",  "px": 20 },
+      "h4":    { "value": "1.5rem",   "px": 24 },
+      "h3":    { "value": "1.75rem",  "px": 28 },
+      "h2":    { "value": "2rem",     "px": 32 },
+      "h1":    { "value": "2.5rem",   "px": 40 },
+      "hero":  { "value": "4.5rem",   "px": 72,  "usage": "Hero product page" }
+    },
+    "line-height": {
+      "base":     { "value": 1.5 },
+      "heading":  { "value": 1.2 }
+    },
+    "font-weight": {
+      "regular":  { "value": 400 },
+      "medium":   { "value": 500, "usage": "Label UI, etichette importanti" },
+      "bold":     { "value": 700, "usage": "Titoli, headline" }
+    }
+  },
+  "spacing": {
+    "space-1":    { "value": "0.25rem", "px": 4,   "usage": "Gap micro, padding icon" },
+    "space-2":    { "value": "0.5rem",  "px": 8,   "usage": "Padding interno small" },
+    "space-3":    { "value": "1rem",    "px": 16,  "usage": "Gap base, padding card" },
+    "space-4":    { "value": "1.5rem",  "px": 24,  "usage": "Padding sezione interna" },
+    "space-5":    { "value": "3rem",    "px": 48,  "usage": "Margine tra sezioni" },
+    "space-hero": { "value": "10rem",   "px": 160, "usage": "Padding verticale hero" }
+  },
+  "breakpoint": {
+    "xs":  { "value": "0px",    "condition": "< 576px" },
+    "sm":  { "value": "576px",  "condition": ">= 576px" },
+    "md":  { "value": "768px",  "condition": ">= 768px" },
+    "lg":  { "value": "992px",  "condition": ">= 992px" },
+    "xl":  { "value": "1200px", "condition": ">= 1200px" },
+    "xxl": { "value": "1400px", "condition": ">= 1400px" }
+  },
+  "layout": {
+    "max-width-content":  { "value": "960px",  "usage": "Hero, contenuto centrato" },
+    "max-width-layout":   { "value": "1140px", "usage": "Layout generale" },
+    "logo-desktop-width": { "value": "392px" },
+    "logo-desktop-height":{ "value": "74px" },
+    "logo-mobile-width":  { "value": "222px" },
+    "logo-mobile-height": { "value": "42px" },
+    "logo-min-width":     { "value": "120px", "usage": "Sotto questa larghezza il wordmark non è leggibile" }
+  },
+  "effect": {
+    "border-radius-base": { "value": "0.375rem", "usage": "Bootstrap default" },
+    "shadow-header":      { "value": "0 0.14rem 0.63rem rgba(0,0,0,0.2)" },
+    "shadow-card-default":{ "value": "0 10px 25px rgba(15,23,42,0.12)" },
+    "shadow-card-hover":  { "value": "0 16px 35px rgba(15,23,42,0.18)" },
+    "transition-btn":     { "value": "background-color 0.3s ease, color 0.3s ease" }
+  },
+  "component": {
+    "button": {
+      "primary": {
+        "background":       "#000000",
+        "color":            "#ffffff",
+        "border":           "#ffffff",
+        "hover-background": "#974686",
+        "hover-color":      "#f8f8f8"
+      },
+      "brand-cta": {
+        "background":       "#b2529e",
+        "color":            "#ffffff",
+        "border":           "#b2529e",
+        "hover-background": "#974686"
+      }
+    },
+    "newsletter-section": {
+      "background":   "#b2529e",
+      "css-class":    ".nl-common",
+      "note":         "Tutti gli stili SCSS nestati sotto .nl-common. Non usare selettori globali."
+    },
+    "top-banner": {
+      "background":   "gradient.brand-banner",
+      "color":        "#ffffff",
+      "text-shadow":  "1px 1px 2px rgba(0,0,0,0.6)"
+    },
+    "cookie-alert": {
+      "background":   "#050505",
+      "color":        "#f5f5f5",
+      "cta-background": "#b2529e",
+      "cta-color":    "#ffffff"
+    }
+  }
+}
